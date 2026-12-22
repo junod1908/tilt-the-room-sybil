@@ -1,10 +1,16 @@
-// TILT THE ROOM: Gravity Is a Lock — an escape room in which gravity itself is the puzzle:
-// the room stays upright while gravity rotates inside it, sliding twelve loose objects across
-// four gravities (48 placements), dropping the brass key into reach, and lighting the paintings
-// upright in turn to spell out the four-symbol door dial. Five locks guard the hero door.
-// This entry point hands the static game/ directory and its screenshots/ to the make.fun
-// grader: it copies both into /output and writes dossier.json (built by the vendored
-// make.fun library) describing them. Serve locally with `node serve.ts`.
+// TILT THE ROOM: Gravity Is a Lock — Sybil experiment build, 22 December 2026.
+// The whole room leans about six degrees toward whichever wall gravity currently
+// pulls to, so the cover frame is a real mid-slide moment every player passes
+// through: twelve loose objects streak across the floor while the hero door,
+// its brass symbol dial, and the inventory strip stay upright and readable.
+// Tilting is the only verb that matters — each of the four gravities parks the
+// furniture somewhere new (48 placements), shakes the screwdriver out of the
+// vent, drops the brass key onto the cushion, and turns the three paintings
+// upright in turn so their symbols can be read into the door dial. Five locks
+// guard the exit: vent, lamp bracket, key drop, symbol dial, deadbolt.
+// This entry point copies the static game/ and screenshots/ beside it into
+// /output and writes dossier.json with the vendored make.fun library, which is
+// the summary the judge reads. Serve locally with `node serve.ts`.
 //
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
